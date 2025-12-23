@@ -7,8 +7,8 @@ export default function Hero() {
   return (
     <div className="relative h-[70vh] min-h-[600px] w-full overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?w=1920"
-        alt="Child watching SpaceX rocket launch"
+        src="https://images.unsplash.com/photo-1516849677043-ef67c9557e16?w=1920&q=80"
+        alt="Rocket launch trajectory at twilight"
         fill
         priority
         className="object-cover"
